@@ -9,5 +9,5 @@ Bản mở rộng miễn phí của Loạn 12 Sứ Quân, game Java 2010 của M
 Các bản tải về sẽ có ở mục [Releases](../../releases).
 
 - Trang web và wiki: https://suquan.vercel.app
-- Facebook: https://www.facebook.com/profile.php?id=61597772952927
+- Facebook: https://www.facebook.com/loan12suquanngoaitruyen
 - YouTube: https://www.youtube.com/@loan12suquanngoaitruyen
