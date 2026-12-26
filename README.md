@@ -2,8 +2,7 @@
 
 Bản mở rộng miễn phí của Loạn 12 Sứ Quân, game Java 2010 của Micro Game và Ola.
 
-- **19/1/2027:** chơi sớm trên Windows, Android, trình duyệt, điện thoại Java và Symbian
-- **30/1/2027:** ra mắt chính thức
+**Sắp ra mắt** trên Windows, Android, trình duyệt, điện thoại Java và Symbian.
 
 Các bản tải về sẽ có ở mục [Releases](../../releases).
 
